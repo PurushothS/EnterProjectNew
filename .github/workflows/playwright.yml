@@ -100,7 +100,7 @@ jobs:
           PY
       - name: Send Allure test result email
         if: always() && steps.prepare_allure.outputs.report_exists == 'true'
-        uses: dawidd6/action-send-mail@v5
+        uses: dawidd6/action-send-mail@v24
         with:
           server_address: ${{ vars.SMTP_HOST }}
           server_port: ${{ vars.SMTP_PORT }}
